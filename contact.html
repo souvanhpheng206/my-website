@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - ติดต่อเรา</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Website</h1>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="contact-form">
+            <h2>ส่งข้อความติดต่อ</h2>
+            <p style="margin-bottom: 1.5rem; color:#666;">หากมีข้อสงสัยหรือต้องการติดต่อ สามารถกรอกฟอร์มด้านล่างได้เลยครับ</p>
+            
+            <!-- ฟอร์มส่งข้อความตามเกณฑ์อาจารย์ -->
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">ชื่อผู้ติดต่อ:</label>
+                    <input type="text" id="name" name="name" placeholder="กรอกชื่อของคุณ" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">อีเมล:</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">ข้อความ:</label>
+                    <textarea id="message" name="message" placeholder="พิมพ์ข้อความที่ต้องการติดต่อ..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">ส่งข้อความ</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Personal Website</p>
+    </footer>
+
+</body>
+</html>
